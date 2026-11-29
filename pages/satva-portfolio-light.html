@@ -2023,6 +2023,8 @@ void main(){
     if (e.target && e.target.closest && e.target.closest('#np')) return;
     start();
   }
+  /* warm the audio cache after the page has finished loading, so the first tap plays instantly */
+  window.addEventListener("load", function () { setTimeout(function () { if (a.paused && !a.currentTime) { a.preload = "auto"; a.load(); } }, 800); });
   start();
 })();
 </script>
