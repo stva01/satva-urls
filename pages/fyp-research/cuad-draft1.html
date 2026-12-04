@@ -52,13 +52,20 @@ details.metric summary::-webkit-details-marker{display:none}
 .metric-body{padding:2px 16px 14px;border-top:1px solid var(--line);font-size:15px}
 .metric-body p{margin:10px 0 4px}
 .metric-hint{font-size:13px;color:var(--muted);font-weight:400}
+.laya-note{background:#fef2f2;border-left:4px solid var(--bad);border-radius:0 10px 10px 0;padding:12px 16px;margin:14px 0;font-size:15px}
+.laya-note .laya-label{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--bad);border-radius:999px;padding:2px 9px;margin-right:8px;vertical-align:middle}
+.laya-note .laya-term{color:var(--bad);font-weight:700}
 @media(max-width:700px){table{min-width:0 !important} .table-wrap{overflow-x:visible} td,th{word-break:break-word}}
 </style></head>
 <body><main class="wrap">
 <p class="kicker">Research pilot · CUAD · QA embeddings</p>
+<div class="callout" id="current" style="margin:14px 0 18px">
+<p style="margin:0 0 6px"><strong>Current state: v4.</strong> The method now runs on <strong>100 contracts</strong> — 4,100 question–answer pairs. The latest run, <strong>v4</strong>, scored <strong>F1 0.885</strong> and <strong>accuracy 0.930</strong>, and every “yes” quote was checked word-for-word against the contract: <strong>100% verbatim</strong> (1,246 of 1,246).</p>
+<p style="margin:0">The 10-contract pilot below is the detailed worked example — the contracts, the questions, the embeddings, a search query — not the current headline. For the full 100-contract story, see <a href="#scale">Scaling to 100 contracts</a>.</p>
+</div>
 <h1>Can you read an embedding?<br>10 contracts, 41 yes/no questions.</h1>
 <p class="lead">Instead of turning a contract into 768 mystery numbers, we asked an AI 41 plain questions about it — <em>“Does it cap liability? Can it be ended early?”</em> — and used the yes/no answers <strong>as</strong> the embedding. Every number can be read, checked, and argued with. This page shows the whole pilot: the contracts, the questions, the embeddings, a search query and its embedding, and the score against lawyers’ labels.</p>
-<nav class="toc"><a href="#scale">Scaling to 100 contracts</a><a href="#v2">What changed in v2</a><a href="#what">1 · What is going on</a><a href="#example">2 · One worked example</a><a href="#retrieval">Retrieval test · Six query vectors &amp; results</a><a href="#all">3 · All 10 contracts</a><a href="#banks">4 · The question banks</a><a href="#results">5 · Results &amp; what’s next</a><a href="#metrics">6 · Every metric, explained</a><a href="#plan">7 · Plan of action</a></nav>
+<nav class="toc"><a href="#current">Current state: v4</a><a href="#scale">Scaling to 100 contracts</a><a href="#v2">What changed in v2</a><a href="#v4">What changed in v4</a><a href="#what">1 · What is going on</a><a href="#example">2 · One worked example</a><a href="#retrieval">Retrieval test · Six query vectors &amp; results</a><a href="#all">3 · All 10 contracts</a><a href="#banks">4 · The question banks</a><a href="#results">5 · Results &amp; what’s next</a><a href="#metrics">6 · Every metric, explained</a><a href="#plan">7 · Plan of action</a></nav>
 <div class="hero-stats">
 <div><span>Accuracy — v2</span><strong>0.939</strong><small>v1 0.917 · 410 answers</small></div>
 <div><span>Precision — v2</span><strong>0.902</strong><small>v1 0.866 · 120 TP · 13 FP</small></div>
@@ -67,7 +74,7 @@ details.metric summary::-webkit-details-marker{display:none}
 <div><span>Evidence verbatim — v2</span><strong>96.2%</strong><small>v1 95.5% · 128 / 133 quotes (v1 128 / 134)</small></div>
 <div><span>All-“no” baseline</span><strong>0.673</strong><small>accuracy if you guess no</small></div>
 </div>
-<p class="small muted">Dataset: CUAD v1 (Hendrycks et al., NeurIPS 2021) · CC BY 4.0 · <a href="https://huggingface.co/datasets/theatticusproject/cuad">huggingface.co/datasets/theatticusproject/cuad</a> · Pilot: first 10 contracts × 41 categories = 410 pairs. First run (v1) 16 Nov 2026; re-pilot with fixed questions (v2) 25 Nov 2026 — v2 numbers are the headline throughout, with v1 kept alongside for comparison.</p>
+<p class="small muted">Dataset: CUAD v1 (Hendrycks et al., NeurIPS 2021) · CC BY 4.0 · <a href="https://huggingface.co/datasets/theatticusproject/cuad">huggingface.co/datasets/theatticusproject/cuad</a> · Pilot: first 10 contracts × 41 categories = 410 pairs. First run (v1) 16 Nov 2026; re-pilot with fixed questions (v2) 25 Nov 2026 — v2 is the latest run for these 10 contracts, with v1 kept alongside for comparison. The current headline is v4 at 100 contracts (see the note at the top).</p>
 
 <section id="scale"><div class="panel">
 <h2>Scaling to 100 contracts — four runs</h2>
@@ -165,6 +172,17 @@ details.metric summary::-webkit-details-marker{display:none}
 <li><strong>Ranking is now coverage-first.</strong> Contracts that match everything the query asked for come first; cosine similarity only orders contracts within the same coverage.</li>
 </ul>
 <p>Every number on this page is v2 unless it is labelled v1.</p>
+</div></section>
+
+<section id="v4"><div class="panel">
+<h2>What changed in v4</h2>
+<p>v4 ran on the 100 contracts (see <a href="#scale">Scaling to 100 contracts</a>). Only <strong>two wordings</strong> changed compared with v3 — everything else stayed the same, so each change’s effect can be seen on its own.</p>
+<ul class="plan-list">
+<li><strong>Competitive Restriction Exception — the wording was replaced outright.</strong> The v3 version barely helped, so v4 says: answer “yes” only when a <em>specific permitted activity</em> is named, and the quote must be the permission itself — not a definition of what the restriction covers, not a condition that lifts the whole restriction, not a way to ask for a waiver. Result: <strong>F1 0.60 → 0.69</strong>, and <strong>false alarms fell from 17 to 3</strong>. Before the run, a check of all of v3’s evidence quotes for this category predicted the trade almost exactly — 10 right / 4 false alarms / 6 missed predicted; the run gave <strong>10 / 3 / 6</strong>. The cost is more misses (2 → 6). It is still the weakest real category.</li>
+<li><strong>Post-Termination Services — the v3 wording stayed, and three new “no” rules were added.</strong> (1) Having to <em>stop</em> doing something when the contract ends is not a continuing service. (2) A permission that survives the end is a right, not an obligation to keep providing a service. (3) Bare cooperation — helping with a handover in words only, with no transition work actually promised — does not count. Result: <strong>F1 0.75 → 0.78</strong>. All three false alarms the rules were written for flipped to “no”, and recall rose too, <strong>0.74 → 0.77</strong>. Two false alarms still fire — no drafted rule fixes them.</li>
+<li><strong>Every “yes” quote was checked word-for-word after answering.</strong> The quotes had slipped in the stability run (96.1% verbatim — small transcription errors, dropped numbers, skipped list items). With the check in place, verbatim evidence is back to <strong>100%</strong> (1,246 of 1,246).</li>
+</ul>
+<p><strong>The honest bit:</strong> the headline F1 gain, 0.881 → 0.885, is <em>not</em> proof v4 is better overall. The last three runs read 0.881 / 0.877 / 0.885 — that spread is the run-to-run noise, and the gain sits inside it. What is real is the two category fixes above, not the headline.</p>
 </div></section>
 
 <section id="what"><div class="panel">
@@ -579,6 +597,8 @@ By: /s/ Shelby J. Butterfield Shelby J. Butterfield Co-Trustee”</span></td></t
 <h2>6 · Every metric, explained</h2>
 <p>Both projects use the same trick — turn text into answers to plain yes/no questions, and use those answers as the embedding — but they were scored in completely different ways. This section puts every metric from both side by side. <strong>Click or tap any metric to expand what it actually means.</strong></p>
 <div class="callout"><strong>Read this first — why you can’t rank these numbers against each other.</strong><p style="margin:6px 0 0">These numbers measure different things. Ours ask: <em>did we say “yes” and “no” in the same places the lawyers did, and do the vectors rank contracts sensibly?</em> The fMRI paper mostly asks: <em>how well do the answers predict real brain activity?</em> — plus one document-ranking test. Predicting brain activity, saying whether a clause is present, and ranking documents are three different jobs with three different levels of difficulty. A bigger number in one paper does <strong>not</strong> mean a better method — 0.939 and 0.116 are not two scores in the same race.</p></div>
+
+<div class="laya-note"><span class="laya-label">Laya only</span><span class="laya-term">ECE</span> and the <span class="laya-term">reliability curve</span> are confidence-calibration metrics for the Laya decision model — the team paper&rsquo;s track, not this QA-Emb pilot — so they are <strong>not measured anywhere on this page</strong>.</div>
 
 <h3>Our pilot — CUAD, 10 contracts, 410 pairs</h3>
 <p class="small muted">Scored by comparing each of the 410 answers (10 contracts × 41 questions) with the lawyers’ labels in CUAD, plus the similarity measures from the worked example in section 2.</p>
