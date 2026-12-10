@@ -1,5 +1,7 @@
 {
   "/": "satva-portfolio-light.html",
+  "command-center": "command-center/index.html",
+  "gre": "https://satva.is-a.dev/command-center#gre",
   "idfy-experience": "IDfy_exp.html",
   "railvision": "https://github.com/stva01/railvision-ai",
   "f1-etl": "https://github.com/stva01/ETL_F1",
@@ -31,6 +33,6 @@
   "test": "https://www.linkedin.com/feed/foryou/",
   "miya-kebabs": "miya-kebabs.html",
   "haircut-plan": "haircut-plan.html",
-  "gre/word-problems": "gre/1-word-problems.html",
-  "gre/stats": "gre/2-stats.html"
+  "gre/word-problems": "command-center/gre/1-word-problems.html",
+  "gre/stats": "command-center/gre/2-stats.html"
 }
