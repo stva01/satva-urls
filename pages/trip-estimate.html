@@ -36,13 +36,124 @@ button.copy{background:transparent;border:1px solid var(--line);border-radius:4p
 section.box{border:2px solid var(--line);border-radius:4px;padding:16px 18px;margin-bottom:20px}
 section.box h3{margin:0 0 8px;font-weight:normal}
 .total{border:2px solid var(--line);padding:16px;text-align:center;font-size:1.3rem;margin-top:24px}
+.nextup{border:2px solid var(--line);border-radius:4px;padding:16px 20px 18px;margin:2px 0 22px;background:rgba(255,255,255,.07)}
+.nextup .nu-label{margin:0 0 6px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.nextup .nu-meta{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}
+.nextup h2.nu-title{margin:0 0 8px;font-size:1.7rem;font-weight:normal;line-height:1.25}
+.nextup .nu-detail{margin:0 0 10px;max-width:72ch}
+.nextup .nu-count{margin:0;font-size:1.05rem}
+.nextup .nu-count b{font-weight:normal;border-bottom:1px dashed var(--line);padding-bottom:1px}
+.nextup .nu-note{margin:10px 0 0;font-size:.85rem}
+.nextup.done{background:transparent;border-style:dashed}
+.nextup.done h2.nu-title{font-size:1.35rem}
 @media(max-width:768px){body{padding:24px 16px 48px}h1{font-size:1.9rem}}
 </style></head>
 <body>
 <header><h1>McLeodganj Trip Plan</h1><p>Mumbai → Delhi → Chandigarh → McLeodganj → Triund → Bir → Barot → Chandigarh → Panvel · 20–29 Dec</p></header>
 <div class="wrap">
+<section class="nextup" id="next-up" aria-live="polite">
+<p class="nu-label" id="nu-label">Next up</p>
+<div class="nu-meta"><span class="date" id="nu-when"></span><span class="kind" id="nu-kind" hidden></span></div>
+<h2 class="nu-title" id="nu-title">Working out the next step</h2>
+<p class="nu-detail" id="nu-detail"></p>
+<p class="nu-count" id="nu-count"></p>
+<p class="note nu-note" id="nu-note">All times IST. This card moves on by itself as each one passes.</p>
+</section>
+<script>
+(function(){
+  var events = [
+    {kind:'TRAIN', when:'Sun 20 Dec · 5:40 pm', title:'Train 12953 to Delhi',
+     detail:'AK Tejas Raj Express, 3AC. Board at Borivali. Departs 5:40 pm, arrives Hazrat Nizamuddin 9:43 am on Mon 21 Dec.',
+     start:'2026-12-20T17:40:00+05:30', end:'2026-12-21T09:43:00+05:30', tail:'until 9:43 am on Mon 21 Dec'},
+    {kind:'TRANSFER', when:'Mon 21 Dec · 9:43 am', title:'Change stations in Delhi',
+     detail:'Off at Hazrat Nizamuddin, across to New Delhi station for the 12:10 pm train.',
+     start:'2026-12-21T09:43:00+05:30', end:'2026-12-21T12:10:00+05:30', tail:'until the 12:10 pm train'},
+    {kind:'TRAIN', when:'Mon 21 Dec · 12:10 pm', title:'Train 22685 to Chandigarh',
+     detail:'CDG Sampark Kranti Express, 3AC. Departs New Delhi 12:10 pm, arrives Chandigarh 3:45 pm.',
+     start:'2026-12-21T12:10:00+05:30', end:'2026-12-21T15:45:00+05:30', tail:'until 3:45 pm'},
+    {kind:'CAB', when:'Mon 21 Dec · 4:15 pm', title:'Tempo to McLeodganj',
+     detail:'Pickup outside Chandigarh railway station. Driver Ashwani Kumar, operator Rakesh Chawla. His number went to the group by email rather than on this page.',
+     start:'2026-12-21T16:15:00+05:30', end:'2026-12-21T19:00:00+05:30', tail:'until 7:00 pm'},
+    {kind:'STAY', when:'Mon 21 Dec · 7:00 pm', title:'Check in at The Hosteller, McLeodganj',
+     detail:'Arrive McLeodganj and check in. Stay 21 to 23 Dec, check-out 11:00 am on Wed 23 Dec.',
+     start:'2026-12-21T19:00:00+05:30', end:'2026-12-23T07:30:00+05:30', tail:'then the Triund trek on Wed 23 Dec'},
+    {kind:'TREK', when:'Wed 23 Dec · 7:30 am', title:'Triund trek',
+     detail:'Start 7:30 am from McLeodganj, camping at the top for the night.',
+     start:'2026-12-23T07:30:00+05:30', end:'2026-12-24T14:00:00+05:30', tail:'then the descent and the drive to Bir on Thu 24 Dec'},
+    {kind:'STAY', when:'Thu 24 Dec · 2:00 pm', title:'Bir: The Hosteller Bam Bir',
+     detail:'Descend, travel to Bir, check in 2:00 pm. Stay 24 to 26 Dec, check-out 11:00 am on Sat 26 Dec.',
+     start:'2026-12-24T14:00:00+05:30', end:'2026-12-26T11:00:00+05:30', tail:'then Barot on Sat 26 Dec'},
+    {kind:'STAY', when:'Sat 26 Dec', title:'Bir to Barot',
+     detail:'Bam Bir check-out is 11:00 am. Barot for the night; the stay details are still to be added.',
+     start:'2026-12-26T11:00:00+05:30', end:'2026-12-27T23:00:00+05:30', tail:'then the run to Chandigarh on Sun 27 Dec'},
+    {kind:'TRAVEL', when:'Sun 27 Dec · 11:00 pm', title:'Head to Chandigarh railway station',
+     detail:'Leave for the station for the 2:17 am departure.',
+     start:'2026-12-27T23:00:00+05:30', end:'2026-12-28T02:17:00+05:30', tail:'until the 2:17 am train'},
+    {kind:'TRAIN', when:'Mon 28 Dec · 2:17 am', title:'Train 12450 to Panvel',
+     detail:'Goa Sampark Kranti Express, 3AC. Departs Chandigarh 2:17 am, arrives Panvel 12:32 am on Tue 29 Dec.',
+     start:'2026-12-28T02:17:00+05:30', end:'2026-12-29T00:32:00+05:30', tail:'until Panvel at 12:32 am on Tue 29 Dec'}
+  ];
+
+  var card = document.getElementById('next-up');
+  if (!card) return;
+  var labelEl = document.getElementById('nu-label');
+  var whenEl = document.getElementById('nu-when');
+  var kindEl = document.getElementById('nu-kind');
+  var titleEl = document.getElementById('nu-title');
+  var detailEl = document.getElementById('nu-detail');
+  var countEl = document.getElementById('nu-count');
+  var noteEl = document.getElementById('nu-note');
+
+  function until(ms){
+    var m = Math.round(ms / 60000);
+    if (m < 1) return 'less than a minute';
+    var d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), mm = m % 60;
+    var parts = [];
+    if (d) parts.push(d + (d === 1 ? ' day' : ' days'));
+    if (h) parts.push(h + (h === 1 ? ' hr' : ' hrs'));
+    if (!d && mm) parts.push(mm + ' min');
+    return parts.join(' ');
+  }
+
+  function render(){
+    var now = Date.now();
+    var ev = null, i;
+    for (i = 0; i < events.length; i++){
+      if (Date.parse(events[i].end) > now){ ev = events[i]; break; }
+    }
+
+    if (!ev){
+      card.className = 'nextup done';
+      labelEl.textContent = 'Trip';
+      whenEl.textContent = '';
+      kindEl.hidden = true;
+      titleEl.textContent = 'Trip done';
+      detailEl.textContent = 'Every leg on this plan is behind you. The last one, train 12450, reached Panvel at 12:32 am on Tue 29 Dec.';
+      countEl.textContent = '';
+      noteEl.textContent = '';
+      return;
+    }
+
+    var start = Date.parse(ev.start);
+    labelEl.textContent = now >= start ? 'On now' : 'Next up';
+    whenEl.textContent = ev.when;
+    kindEl.textContent = ev.kind;
+    kindEl.hidden = false;
+    titleEl.textContent = ev.title;
+    detailEl.textContent = ev.detail;
+    if (now >= start){
+      countEl.innerHTML = '<b>On now</b> · ' + ev.tail + '.';
+    } else {
+      countEl.innerHTML = 'Starts in <b>' + until(start - now) + '</b>.';
+    }
+  }
+
+  render();
+  setInterval(render, 30000);
+})();
+</script>
+
 <div class="summary">
-<div class="sum"><b>First up</b><span>Sun 20 Dec, 5:40 pm — Train 12953</span></div>
 <div class="sum"><b>Stays booked</b><span>McLeodganj 21–23 Dec · Bam Bir 24–26 Dec</span></div>
 <div class="sum"><b>To fix</b><span><a href="#to-fix">3 items</a> — Bir transport, Barot stay, return roster</span></div>
 <div class="sum"><b>Day costs (estimates)</b><span>₹27,500 · 22–27 Dec + misc</span></div>
