@@ -101,14 +101,15 @@ a{color:#fff}
    from here.
 
      {date:'2026-12-20', item:'Zomato dinner', category:'Trip',
-      amount:1661.41, back:0, split:9, note:'anything worth remembering'}
+      amount:1661.41, back:0, split:9, fronted:true, note:'anything worth remembering'}
 
      date      YYYY-MM-DD
      item      what you paid for
      category  Trip / Food / Travel / Shopping / Bills / Health / Other
                (a new word simply becomes a new category)
      amount    rupees, number only, no commas or ₹
-     back      rupees already collected back from other people (0 if none)
+     back      rupees collected back from other people (0 if none)
+     fronted   true only when Satva paid for other people; only these get collection badges
      split     how many people shared it, optional — shows the per-head figure
      note      optional, one line
 
@@ -117,13 +118,13 @@ a{color:#fff}
    back set to however much has come back so far.
    ======================================================================== */
 const ENTRIES = [
-  {date:'2026-12-20', item:'DMart groceries', category:'Trip', amount:470, back:470,
+  {date:'2026-12-20', item:'DMart groceries', category:'Trip', amount:470, back:470, fronted:true,
    note:'Paid on the trip. Collected from the crew, nothing outstanding.'},
 
   {date:'2026-12-20', item:'Zomato dinner', category:'Trip', amount:1661.41, back:0,
-   split:9, note:'Split across the nine. Not collected yet.'},
+   split:9, fronted:true, note:'Split across the nine. Not collected yet.'},
 
-  {date:'2026-12-21', item:'Chandigarh station waiting room', category:'Travel', amount:360, back:360,
+  {date:'2026-12-21', item:'Chandigarh station waiting room', category:'Travel', amount:360, back:0,
    note:'Paid by Satva for himself. Nothing to collect back.'}
 ];
 
@@ -153,7 +154,7 @@ const ENTRIES = [
   cats.sort();
 
   var totalSpent = ENTRIES.reduce(function(a,e){ return a + e.amount; }, 0);
-  var outstanding = ENTRIES.reduce(function(a,e){ return a + Math.max(0, e.amount - (e.back||0)); }, 0);
+  var outstanding = ENTRIES.reduce(function(a,e){ return a + (e.fronted ? Math.max(0, e.amount - (e.back||0)) : 0); }, 0);
   var latestMonth = ENTRIES.length ? ENTRIES.map(function(e){return monthKey(e.date);}).sort().pop() : null;
   var latestTotal = ENTRIES.filter(function(e){ return monthKey(e.date) === latestMonth; })
                            .reduce(function(a,e){ return a + e.amount; }, 0);
@@ -211,12 +212,14 @@ const ENTRIES = [
     }
     if (e.note) bits.push(e.note);
     var back = e.back || 0;
-    if (back >= e.amount && e.amount > 0) {
-      bits.push('<span class="tag ok">Collected</span>');
-    } else if (back > 0) {
-      bits.push('<span class="tag due">' + money(e.amount - back) + ' still to collect</span>');
-    } else if (back === 0 && e.split && e.split > 1) {
-      bits.push('<span class="tag due">' + money(e.amount) + ' still to collect</span>');
+    if (e.fronted) {
+      if (back >= e.amount && e.amount > 0) {
+        bits.push('<span class="tag ok">Collected</span>');
+      } else if (back > 0) {
+        bits.push('<span class="tag due">' + money(e.amount - back) + ' still to collect</span>');
+      } else {
+        bits.push('<span class="tag due">' + money(e.amount) + ' still to collect</span>');
+      }
     }
     if (bits.length) {
       var sub = document.createElement('span');
@@ -293,7 +296,7 @@ const ENTRIES = [
 
   // outstanding list
   var outEl = document.getElementById('out-list');
-  var due = ENTRIES.filter(function(e){ return (e.back||0) < e.amount; })
+  var due = ENTRIES.filter(function(e){ return e.fronted && (e.back||0) < e.amount; })
                    .sort(function(a,b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
   if (!due.length) {
     var p0 = document.createElement('p');
