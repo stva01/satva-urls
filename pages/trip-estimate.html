@@ -10,36 +10,37 @@
 <meta property="og:type" content="article">
 <style>
 @font-face{font-family:Virgil;src:url(assets/virgil.woff2) format("woff2");font-display:swap}
-:root{--bg:#0d3b78;--line:rgba(255,255,255,.85);--soft:rgba(255,255,255,.35);--grid:rgba(255,255,255,.07)}
+:root{--bg:#0d3b78;--line:rgba(255,255,255,.85);--soft:rgba(255,255,255,.35);--grid:rgba(255,255,255,.07);--row:rgba(255,255,255,.16)}
 *{box-sizing:border-box}
-body{margin:0;padding:32px 20px 60px;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:#fff;font-family:Virgil,"Segoe Print","Comic Sans MS",cursive;line-height:1.45;-webkit-font-smoothing:antialiased}
-header{max-width:840px;margin:0 auto 24px;text-align:center}
-h1{font-size:2.3rem;margin:0 0 8px;font-weight:normal;line-height:1.15}
-header .sub{margin:0;opacity:.85;font-size:1rem}
-.wrap{max-width:840px;margin:0 auto}
-.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:22px 0 30px}
-.g{border:2px solid var(--line);border-radius:4px;padding:12px 15px}
-.g b{display:block;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;font-weight:normal;margin-bottom:3px}
-.g span{font-size:1rem}
-.route{text-align:center;font-size:.95rem;opacity:.9;margin:0 0 24px;line-height:1.7}
+body{margin:0;padding:32px 20px 60px;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:#fff;font-family:Virgil,"Segoe Print","Comic Sans MS",cursive;line-height:1.35;-webkit-font-smoothing:antialiased}
+header{max-width:820px;margin:0 auto 20px;text-align:center}
+h1{font-size:2.2rem;margin:0 0 6px;font-weight:normal;line-height:1.15}
+header .sub{margin:0;opacity:.85;font-size:.98rem}
+.wrap{max-width:820px;margin:0 auto}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 26px}
+.g{border:2px solid var(--line);border-radius:4px;padding:10px 14px}
+.g b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;font-weight:normal;margin-bottom:2px}
+.g span{font-size:.98rem}
+.route{text-align:center;font-size:.92rem;opacity:.9;margin:0 0 22px;line-height:1.6}
 .timeline{border-left:2px solid var(--line);margin:0 0 0 8px;padding:0}
-.day{border:2px solid var(--line);border-radius:4px;margin:0 0 14px 22px;padding:14px 18px 16px;position:relative;background:rgba(255,255,255,.03)}
-.day:before{content:"";position:absolute;left:-33px;top:20px;width:12px;height:12px;border-radius:50%;background:#fff}
-.day .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}
-.date{font-size:1rem}
-.kind{border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:.9}
-.day ul{list-style:none;margin:0;padding:0}
-.day li{position:relative;padding:2px 0 2px 18px;font-size:.98rem}
-.day li:before{content:"";position:absolute;left:3px;top:.66em;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.75}
-h2.sec{font-weight:normal;font-size:1.5rem;margin:32px 0 12px}
+.day{border:2px solid var(--line);border-radius:4px;margin:0 0 12px 22px;padding:12px 16px 10px;position:relative;background:rgba(255,255,255,.03)}
+.day:before{content:"";position:absolute;left:-33px;top:18px;width:12px;height:12px;border-radius:50%;background:#fff}
+.day .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 6px;padding-bottom:6px;border-bottom:1px solid var(--row)}
+.date{font-size:1.08rem}
+.kind{border:1px solid var(--line);border-radius:999px;padding:0 9px;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:.85}
+.row{display:grid;grid-template-columns:80px 1fr;gap:12px;padding:3px 0;align-items:baseline;border-bottom:1px dashed var(--row)}
+.row:last-child{border-bottom:0}
+.row .t{font-size:.84rem;opacity:.62;white-space:nowrap}
+.row .w{font-size:.96rem}
+h2.sec{font-weight:normal;font-size:1.4rem;margin:30px 0 10px}
 ul.list{list-style:none;margin:0;padding:0}
-ul.list li{border:2px solid var(--line);border-radius:4px;padding:10px 16px;margin:0 0 10px;font-size:.98rem}
+ul.list li{border:2px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 8px;font-size:.95rem;line-height:1.35}
 ul.list li b{font-weight:normal}
-ul.list li em{font-style:normal;opacity:.75;padding:0 6px}
+ul.list li em{font-style:normal;opacity:.55;padding:0 6px}
 a{color:#fff}
-footer{max-width:840px;margin:34px auto 0;padding-top:18px;border-top:1px solid var(--soft);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;font-size:.9rem;opacity:.85}
+footer{max-width:820px;margin:32px auto 0;padding-top:16px;border-top:1px solid var(--soft);display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;font-size:.88rem;opacity:.85}
 footer nav{display:flex;gap:16px;flex-wrap:wrap}
-@media(max-width:600px){body{padding:24px 15px 44px}h1{font-size:1.85rem}.day{margin-left:16px}.day:before{left:-27px}}
+@media(max-width:600px){body{padding:22px 14px 40px}h1{font-size:1.8rem}.day{margin-left:14px;padding:10px 12px 8px}.day:before{left:-25px}.row{grid-template-columns:64px 1fr;gap:9px}.row .w{font-size:.94rem}}
 </style>
 </head>
 <body>
@@ -62,97 +63,78 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 
   <div class="day">
     <div class="top"><span class="date">Sun 20 Dec</span><span class="kind">Train</span></div>
-    <ul>
-      <li>Boarded at Borivali, 5:40 pm</li>
-      <li>Tejas Raj, Mumbai Central to Nizamuddin</li>
-      <li>Dinner ordered to the train at Vadodara</li>
-    </ul>
+    <div class="row"><span class="t">5:40 pm</span><span class="w">Borivali, boarded</span></div>
+    <div class="row"><span class="t"></span><span class="w">Tejas Raj, Mumbai Central to Nizamuddin</span></div>
+    <div class="row"><span class="t">night</span><span class="w">Vadodara, dinner ordered to the train</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Mon 21 Dec</span><span class="kind">Travel</span></div>
-    <ul>
-      <li>Nizamuddin, 9:43 am</li>
-      <li>Chandigarh train taken from Nizamuddin, not New Delhi</li>
-      <li>Platform 3 has two sides. Nearly missed it</li>
-      <li>Chandigarh, 3:45 pm. Station waiting room</li>
-      <li>Tempo up. The Hosteller McLeodganj</li>
-    </ul>
+    <div class="row"><span class="t">9:43 am</span><span class="w">Nizamuddin</span></div>
+    <div class="row"><span class="t"></span><span class="w">Chandigarh train, taken from Nizamuddin not New Delhi</span></div>
+    <div class="row"><span class="t"></span><span class="w">Platform 3 has two sides. Nearly missed it</span></div>
+    <div class="row"><span class="t">3:45 pm</span><span class="w">Chandigarh, station waiting room</span></div>
+    <div class="row"><span class="t">4:15 pm</span><span class="w">Tempo up the hill</span></div>
+    <div class="row"><span class="t">evening</span><span class="w">The Hosteller McLeodganj</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Tue 22 Dec</span><span class="kind">McLeodganj</span></div>
-    <ul>
-      <li>Scooties from a place in town</li>
-      <li>Rode around McLeodganj</li>
-      <li>Lunch: Jimmy's Italian Bakery</li>
-    </ul>
+    <div class="row"><span class="t"></span><span class="w">Scooties from a place in town</span></div>
+    <div class="row"><span class="t"></span><span class="w">Rode around McLeodganj</span></div>
+    <div class="row"><span class="t">lunch</span><span class="w">Jimmy's Italian Bakery</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Wed 23 Dec</span><span class="kind">Trek</span></div>
-    <ul>
-      <li>Triund trail, out at 7:30</li>
-      <li>9 km, 1,400 m of climb, 2,850 m at the top</li>
-      <li>Reached the top</li>
-      <li>Licensed guide, Trekker Information Form, undertaking filed at the police station</li>
-      <li>Sunrise to sunset only under the new Kangra rules</li>
-      <li>One of us off a scooter the night before, shoulder</li>
-    </ul>
+    <div class="row"><span class="t">7:30 am</span><span class="w">Triund trail</span></div>
+    <div class="row"><span class="t"></span><span class="w">9 km, 1,400 m of climb, 2,850 m at the top</span></div>
+    <div class="row"><span class="t"></span><span class="w">Reached the top</span></div>
+    <div class="row"><span class="t"></span><span class="w">Licensed guide, Trekker Information Form, undertaking at the police station</span></div>
+    <div class="row"><span class="t"></span><span class="w">Sunrise to sunset only, new Kangra rules</span></div>
+    <div class="row"><span class="t"></span><span class="w">One of us off a scooter the night before, shoulder</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Thu 24 Dec</span><span class="kind">Travel</span></div>
-    <ul>
-      <li>Lunch: Four Seasons, McLeodganj</li>
-      <li>Drive down to Bir</li>
-      <li>The Hosteller Bam Bir, two nights</li>
-    </ul>
+    <div class="row"><span class="t">lunch</span><span class="w">Four Seasons, McLeodganj</span></div>
+    <div class="row"><span class="t"></span><span class="w">Drive down to Bir</span></div>
+    <div class="row"><span class="t">2:00 pm</span><span class="w">The Hosteller Bam Bir, two nights</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Fri 25 Dec</span><span class="kind">Bir</span></div>
-    <ul>
-      <li>Christmas in the valley</li>
-      <li>Flying called off: wind and rain in Bir, snow up at Billing</li>
-      <li>Slow day at the hostel</li>
-      <li>Myngl: veg only, no outside food</li>
-    </ul>
+    <div class="row"><span class="t"></span><span class="w">Christmas in the valley</span></div>
+    <div class="row"><span class="t"></span><span class="w">Flying called off: wind and rain in Bir, snow at Billing</span></div>
+    <div class="row"><span class="t">dinner</span><span class="w">Myngl at the hostel. Veg only, no outside food</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Sat 26 Dec</span><span class="kind">Paragliding</span></div>
-    <ul>
-      <li>Paragliding, Insta360 running</li>
-      <li>Bir to Rajgundha</li>
-      <li>On to Barot</li>
-      <li>Hotel Krishna Broad Valley: two bunk rooms, one with the balcony</li>
-    </ul>
+    <div class="row"><span class="t">morning</span><span class="w">Paragliding, Insta360 running</span></div>
+    <div class="row"><span class="t"></span><span class="w">Bir to Rajgundha</span></div>
+    <div class="row"><span class="t"></span><span class="w">On to Barot</span></div>
+    <div class="row"><span class="t">night</span><span class="w">Hotel Krishna Broad Valley. Two bunk rooms, one with the balcony</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Sun 27 Dec</span><span class="kind">Travel</span></div>
-    <ul>
-      <li>Barot in the morning</li>
-      <li>Lunch: Pindi Kitchen, Bir</li>
-      <li>Long drive to Chandigarh</li>
-      <li>Train at 2:17 am</li>
-    </ul>
+    <div class="row"><span class="t">11:00 am</span><span class="w">Barot, checked out</span></div>
+    <div class="row"><span class="t">lunch</span><span class="w">Pindi Kitchen, Bir</span></div>
+    <div class="row"><span class="t"></span><span class="w">Long drive to Chandigarh</span></div>
+    <div class="row"><span class="t">late</span><span class="w">Chandigarh station</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Mon 28 Dec</span><span class="kind">Train</span></div>
-    <ul>
-      <li>Chandigarh to Panvel, the whole day</li>
-      <li>Maggi over in the aisle around Surat</li>
-    </ul>
+    <div class="row"><span class="t">2:17 am</span><span class="w">Train out of Chandigarh</span></div>
+    <div class="row"><span class="t"></span><span class="w">All day on board, going west</span></div>
+    <div class="row"><span class="t">evening</span><span class="w">Maggi over in the aisle around Surat</span></div>
   </div>
 
   <div class="day">
     <div class="top"><span class="date">Tue 29 Dec</span><span class="kind">Home</span></div>
-    <ul>
-      <li>Panvel, 12:32 am</li>
-    </ul>
+    <div class="row"><span class="t">12:32 am</span><span class="w">Panvel</span></div>
   </div>
 
 </div>
