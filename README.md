@@ -126,3 +126,22 @@ Every request logs to stdout (visible in **Vercel Dashboard → Functions → Lo
 ## License
 
 MIT
+
+---
+
+## Update the command centre (satva.is-a.dev/command-center)
+
+Today, GRE and Fitness render from **one data file**: `pages/command-center/data.json`.
+
+1. Edit `pages/command-center/data.json` (plain JSON: `today`, `gre`, `fitness` blocks).
+2. Commit and push to `main`/`master`. Vercel deploys in about 30 seconds.
+
+That is the whole update. No HTML surgery, no build step, nothing outside this repo.
+
+| File | Purpose |
+|---|---|
+| `pages/command-center/data.json` | All the content for Today, GRE and Fitness |
+| `pages/command-center/index.html` | The shell: styles, tabs, renderer, plus the static Trip and Money tabs |
+| `api/index.py` | Serves the data file at `/command-center/data.json` (the hub fetches it) |
+
+The renderer understands these shapes: `facts` (`b`, `lbl`, `note`), `rows` (`title`, `note`, `val` or `badge`), `plain` items (`b`, `note`), `steps`, `links`, `radar` (`label`, `pct`), `sessions` (`date`, `title`, `note`, `level` 1-4), `groups` for mistake lists (`title`, `note`, `badge`). Anything you leave out simply does not render, so a new metric or row is one line of JSON.

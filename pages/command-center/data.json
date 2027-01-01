@@ -1,0 +1,468 @@
+{
+  "updated": "Fri 1 Jan 2027, 9:10 pm IST",
+  "headline": "GRE baseline 280. Numbers in at 12 of 20. Fractions on 2 Jan.",
+
+  "today": {
+    "num": "01",
+    "name": "Today",
+    "sub": "Friday 1 January 2027. What is done, what is left, what is next.",
+    "now": {
+      "title": "Tomorrow morning: fractions, before anything else",
+      "body": "Numbers is in. First Classwork attempt, 12 of 20, and two rules explain three of the seven misses. Fractions get the first slot on the morning of 2 Jan."
+    },
+    "facts": [
+      { "b": "12 of 20", "lbl": "Numbers Classwork", "note": "60% on the first go. The portal's 13 and 21/20 are its counter bug; question by question it is 12." },
+      { "b": "Full body", "lbl": "Done today", "note": "First session since 18 Dec, same weights as December. Incline press is the soft spot, leg extension got its first number." },
+      { "b": "5 and 2", "lbl": "Real gaps, then slips", "note": "Five gaps, two boundary slips, and Q15 where the portal never recorded an answer." },
+      { "b": "Words", "lbl": "Done, 31 Dec", "note": "Reported just after midnight. Anki words are the one thing that ran straight through the trip." }
+    ],
+    "recent": {
+      "title": "The last two days",
+      "items": [
+        { "b": "Thu 31 Dec: words, no quant", "note": "Words done and reported after midnight. Quant did not happen on the 31st either, so the first Numbers block moved to 1 Jan." },
+        { "b": "Fri 1 Jan: full body, completed", "note": "First session since 18 Dec, at the December weights. Three sets an exercise from now on. Full numbers on the Fitness tab." },
+        { "b": "Fri 1 Jan: Numbers Classwork, 12 of 20", "note": "The first Numbers data point. Five real gaps, two slips, one question the portal never recorded." },
+        { "b": "Fri 1 Jan: words", "note": "Not reported yet at the time this was written. The nightly check-in covers it." }
+      ]
+    },
+    "left": {
+      "title": "What is left",
+      "items": [
+        { "b": "Sat 2 Jan, morning: fractions", "note": "First fractions set, before anything else in the day." },
+        { "b": "Drill the two rules", "note": "A root never splits over a sum. Multiples between two numbers are counted by subtracting, never by dividing the span." },
+        { "b": "Numbers: Warmup, then the numbered tests", "note": "Classwork is done; the Warmup layer and the numbered tests are still untouched." },
+        { "b": "Anki, every day", "note": "241 new cards still untouched. Days, not pace, is what decides the timeline." },
+        { "b": "Mock 2 once Numbers and fractions are in", "note": "Full two hours, compared against 280." }
+      ]
+    },
+    "numbers": {
+      "title": "Where the numbers sit",
+      "facts": [
+        { "b": "280", "lbl": "Mock 1, the baseline", "note": "Verbal 141, Quant 139, in 43 minutes of about 2 hours." },
+        { "b": "12 of 20", "lbl": "Numbers Classwork", "note": "60%. The first Numbers number to beat." },
+        { "b": "39 of 60", "lbl": "Word problems, solo", "note": "Three solo runs. The assisted 17 of 20 is left out on purpose." },
+        { "b": "75.35 kg", "lbl": "Last weigh-in, 4 Dec", "note": "Cutting before the trip, about 300-400 kcal under a day. Nothing weighed since." }
+      ]
+    },
+    "next": { "go": "gre", "label": "Next: GRE" }
+  },
+
+  "gre": {
+    "num": "02",
+    "name": "GRE",
+    "sub": "Baseline 280. Numbers in at 12 of 20. Fractions next. Words every day.",
+    "now": {
+      "title": "Numbers is in at 12 of 20. Two rules fix three of the seven misses.",
+      "body": "First Numbers Classwork attempt, 20 questions, 60%. Question by question it is 12 right, 7 wrong, and Q15, which the portal never recorded an answer for. Speed was not the problem: the wrong answers averaged 1:03, the right ones 1:28.",
+      "steps": [
+        "Root over a sum never splits: sqrt(9x squared) is 3x, but sqrt(100 + 25) is not 15. Q4 and Q16 are both this one rule.",
+        "Multiples between two numbers: count up from 1 to each end and subtract. Never divide the span. Q17 was 142 - 14 = 128, not 900/7.",
+        "Squaring a binomial: (5^20 + 5^-20) squared carries a cross term of 2, so it beats 5^40 + 5^-40. Q14 dropped the middle.",
+        "Must-be-true: hunt the counterexample first, smallest numbers and sign flips. Q19 dies at b = -1, a = 1.",
+        "Fractions: first set the morning of 2 Jan. Then Mock 2, the full two hours."
+      ]
+    },
+    "links": [
+      { "href": "/gre/numbers", "label": "Numbers cheat sheet" },
+      { "href": "/gre/fractions", "label": "Fractions cheat sheet" },
+      { "href": "/gre/word-problems", "label": "Word problems" },
+      { "href": "/gre/stats", "label": "Statistics" }
+    ],
+    "metrics": {
+      "title": "Metrics",
+      "facts": [
+        { "b": "60%", "lbl": "Numbers Classwork", "note": "12 of 20, first attempt, 1 Jan" },
+        { "b": "41%", "lbl": "Verbal accuracy, Mock 1", "note": "11 of 27" },
+        { "b": "39%", "lbl": "Quant accuracy, Mock 1", "note": "11 of 28" },
+        { "b": "43 min", "lbl": "Time used, Mock 1", "note": "of about 118 min allowed" },
+        { "b": "36 s", "lbl": "Per quant question", "note": "target about 105 s" },
+        { "b": "4", "lbl": "Blanks in Mock 1", "note": "skipped, not wrong" },
+        { "b": "22.13%", "lbl": "Anki again rate", "note": "27 of 122 cards, night of 30 Dec" },
+        { "b": "21 of 31", "lbl": "Anki days, last month", "note": "67.7%. Ten days off, most of them on the trip" }
+      ],
+      "note": "Mock 1 counts are question-level tallies. The portal's own summary counters disagree slightly, so trust these for trends, not exact values."
+    },
+    "weak": {
+      "title": "Weak spots",
+      "radar": [
+        { "label": "Numbers", "pct": 60 },
+        { "label": "Quant basics", "pct": 75 },
+        { "label": "Statistics", "pct": 73 },
+        { "label": "Quant mixed set", "pct": 13 },
+        { "label": "Word problems", "pct": 65 },
+        { "label": "Reading comp", "pct": 76 },
+        { "label": "Verbal in mock", "pct": 41 },
+        { "label": "Vocab recall", "pct": 80 }
+      ],
+      "note": "Percent correct from real results. Numbers is the 1 Jan Classwork. Statistics pools all five runs. Word problems pools the three solo runs; the assisted Test 2 is left out on purpose.",
+      "rows": [
+        { "title": "Quant mixed set", "note": "Mock 1 quant set 2: 2 of 16, rushed", "val": "13%" },
+        { "title": "Verbal in mock", "note": "Mock 1 verbal: 11 of 27", "val": "41%" },
+        { "title": "Numbers", "note": "Classwork, first attempt: 12 of 20, five real gaps and two slips", "val": "60%" },
+        { "title": "Word problems", "note": "WP classwork 11 of 20 (29 Nov), WP Test 1 12 of 20 and WP Test 3 16 of 20, so 39 of 60. The assisted 17 of 20 on Test 2 is left out", "val": "65%" }
+      ]
+    },
+    "callout": {
+      "title": "What changed on 1 Jan",
+      "body": "Numbers opened with 12 of 20 on the Classwork layer, the first Numbers data point there is. Five of the seven misses are rules, not speed: a root split over a sum twice (Q4, Q16), a squared binomial with the cross term dropped (Q14), a span divided instead of counted (Q17), and a must-be-true picked without a counterexample (Q19). The two slips were both boundary reads (Q13, Q18). Q15 is the submit glitch again: the portal marks it wrong but nothing of his was ever recorded, so it is not counted either way."
+    },
+
+    "topics": {
+      "title": "Topics",
+      "quant": {
+        "head": "Quant",
+        "headNote": "4 of 9 started, five still mock-only",
+        "items": [
+          { "name": "Numbers", "tag": "Started 31 Dec", "dot": "practised", "note": "Classwork first attempt 12 of 20 on 1 Jan. Warmup layer and the numbered tests still untouched. Cheat sheet at /gre/numbers" },
+          { "name": "Fractions, Decimals, Percentage", "tag": "Next up", "dot": "ongoing", "note": "First set the morning of 2 Jan. Cheat sheet live at /gre/fractions. Reciprocals missed in the mock" },
+          { "name": "Word Problems", "tag": "Practised", "dot": "practised", "note": "39 of 60 solo across three runs: 11 of 20 (29 Nov), 12 of 20 (Test 1), 16 of 20 (Test 3, 10 Dec). The 17 of 20 on Test 2 had 4 helped. Remaining gap: distance with time" },
+          { "name": "Statistics", "tag": "Practised", "dot": "practised", "note": "Effectively closed: 17 of 20 (Test 1 attempt 2), 18 of 20 (Test 3), 18 of 19 scorable (Test 4). Mixed sets or Mock 2 next" },
+          { "name": "Sets, Counting, Probability", "tag": "Mock only", "dot": "mock", "note": "No dedicated test yet" },
+          { "name": "Geometry", "tag": "Mock only", "dot": "mock", "note": "Parallel-line question missed" },
+          { "name": "Coordinate Geometry", "tag": "Mock only", "dot": "mock", "note": "Missed in mock" },
+          { "name": "Algebra, Inequalities, Series", "tag": "Mock only", "dot": "mock", "note": "Function and equation misses" },
+          { "name": "Data Interpretation", "tag": "Mock only", "dot": "mock", "note": "Solid early, two pie-chart blanks later" }
+        ]
+      },
+      "verbal": {
+        "head": "Verbal",
+        "headNote": "3 of 4 with practice beyond the mock",
+        "items": [
+          { "name": "Text Completion", "tag": "Daily Anki", "dot": "ongoing", "note": "Biggest verbal gap in the mock. Anki feeds it" },
+          { "name": "Sentence Equivalence", "tag": "Daily Anki", "dot": "ongoing", "note": "Vocab-in-context misses, even easy ones" },
+          { "name": "Reading Comprehension", "tag": "Practised", "dot": "practised", "note": "RC1 76%. Inference and tone are the gap" },
+          { "name": "AWA", "tag": "Mock only", "dot": "mock", "note": "Wrote a full Issue essay. Not scored by the portal" }
+        ]
+      },
+      "note": "The portal also has Mix Sets and Diagnostic Tests for Quant and Verbal. None taken yet."
+    },
+
+    "mistakes": {
+      "title": "Mistakes",
+      "types": [
+        { "n": "24", "label": "Concept" },
+        { "n": "16", "label": "Rushed" },
+        { "n": "2", "label": "Vocab" },
+        { "n": "2", "label": "Blank" }
+      ],
+      "note": "Concept: you did not know the idea. Rushed: likely knew it, ran out of care. Vocab: word in context. Blank: left unanswered. Rushed and Concept are my reading of the question, not a portal label.",
+      "groups": [
+        {
+          "name": "Numbers",
+          "count": "7 open",
+          "open": true,
+          "items": [
+            { "title": "Root split over a sum: sqrt(x squared + 8x squared) answered x + 2 sqrt2 x, it is 3x", "note": "Classwork Q4, level 3, 30 s", "badge": "Concept" },
+            { "title": "Root split over a sum again: sqrt(100 + 25) answered 15, it is 5 sqrt5", "note": "Classwork Q16, level 3, 9 s. Nine seconds, so it is a rule he believes, not a slip", "badge": "Concept" },
+            { "title": "Squared a binomial and dropped the cross term: (5^20 + 5^-20) squared beats 5^40 + 5^-40 by 2", "note": "Classwork Q14, level 4, 56 s", "badge": "Concept" },
+            { "title": "Multiples of 7 between 100 and 1,000: divided the span (900/7) instead of counting and subtracting, 142 - 14 = 128", "note": "Classwork Q17, level 3, 79 s", "badge": "Concept" },
+            { "title": "Must-be-true picked without a counterexample: B fails at b = -1, a = 1", "note": "Classwork Q19, level 5, 76 s", "badge": "Concept" },
+            { "title": "Boundary read on a shifted segment: X stops at 10, so the overlap is 7 to 10, four integers, not five", "note": "Classwork Q13, level 4, 104 s", "badge": "Rushed" },
+            { "title": "Endpoint count on overlapping tick marks: every multiple of 1/3 is also a multiple of 1/6, so the 1/3 count is the answer, 14 not 18", "note": "Classwork Q18, level 4, 59 s", "badge": "Rushed" },
+            { "title": "Units-digit cyclicity", "note": "Mock 1, Quant set 2, level 3", "badge": "Rushed" },
+            { "title": "Digit reversal", "note": "Mock 1, Quant set 2", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Statistics",
+          "count": "12 open",
+          "open": false,
+          "items": [
+            { "title": "Range from a frequency table", "note": "Stats Test 1, Q1, level 3", "badge": "Concept" },
+            { "title": "Mean redistribution", "note": "Stats Test 1, Q5, level 4", "badge": "Concept" },
+            { "title": "Mean and median of a long multiples list", "note": "Stats Test 1, Q6, level 4", "badge": "Concept" },
+            { "title": "Average of 3x, x, y equals 2x", "note": "Stats Test 1, Q7, level 3", "badge": "Concept" },
+            { "title": "Median versus mean", "note": "Stats Test 1, Q14, level 5", "badge": "Concept" },
+            { "title": "SD comparison (Column A/B)", "note": "Mock 1, Quant set 1. All SD comparisons right in Stats Test 2", "badge": "Fixed" },
+            { "title": "SD concept trap (stays the same)", "note": "Mock 1, Quant set 2. Fixed in Stats Test 2, level 2", "badge": "Fixed" },
+            { "title": "SD of identical numbers is 0", "note": "Stats Test 2, 1 miss", "badge": "Concept" },
+            { "title": "Weighted averages and mean/median interplay (about 10 of 12 misses)", "note": "Stats Test 2. Redo Q15, Q19, Q20, level 4", "badge": "Concept" },
+            { "title": "Select-all slip on the SD 110/50 question: picked an extra option by accident, got help and understands it now", "note": "Stats Test 1 attempt 2 (RE Test 1), Q12", "badge": "Rushed" },
+            { "title": "Mean versus median (days-in-month question)", "note": "Stats Test 3, Q4", "badge": "Rushed" },
+            { "title": "Close spreads: compare the squared gaps from each set's own mean (A: 948 around 79, B: 830.75 around 75.25)", "note": "Stats Test 3, Q19, close call", "badge": "Concept" },
+            { "title": "Range versus IQR", "note": "Stats Test 1 attempt 2 (RE Test 1), Q20", "badge": "Concept" },
+            { "title": "Arithmetic sign slip: K = 23 exactly, he picked 22 after rounding 22.8", "note": "Stats Test 4, Q10. Only genuine miss in Test 4", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Word Problems",
+          "count": "8 open",
+          "open": false,
+          "items": [
+            { "title": "Fractions of workers", "note": "Mock 1, Quant set 1", "badge": "Concept" },
+            { "title": "Rest stops: four breaks in 50 miles, not five. Counted one after the finish, picked 330, key 324", "note": "WP Test 2, Q10, level 4", "badge": "Rushed" },
+            { "title": "Carried the twin question's answer over: Fritz splits the first third by time, so 4.5 h, not Mike's 5", "note": "WP Test 2, Q14, answered in 5 s, level 5", "badge": "Rushed" },
+            { "title": "Dollars versus cents: the arithmetic was right, the answer asked for 44, not 0.44", "note": "WP Test 2, Q18, level 4", "badge": "Rushed" },
+            { "title": "Distance and time together: took the distance ratio 2:1 and dropped the time condition, key 6:1. Same idea missed in WP Classwork Q15", "note": "WP Test 3, Q10, answered in 7 s, level 4", "badge": "Concept" },
+            { "title": "Rate to hours: dropped the t and picked A after 6.5 min. The key marks C, which is dimensionally wrong; checked on the dimension the answer is B", "note": "WP Test 3, Q17, level 3", "badge": "Concept" },
+            { "title": "Seconds in an hour: used 6,000 instead of 3,600, so 600,000 instead of 360,000", "note": "WP Test 3, Q20, level 3", "badge": "Rushed" },
+            { "title": "Ratios", "note": "Mock 1, Quant set 2", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Algebra, Inequalities, Series",
+          "count": "3 open",
+          "open": false,
+          "items": [
+            { "title": "Function evaluation", "note": "Mock 1, Quant set 2", "badge": "Rushed" },
+            { "title": "Equation question", "note": "Mock 1, Quant set 1", "badge": "Concept" },
+            { "title": "Tiles and patterns", "note": "Mock 1, Quant set 2", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Reading Comprehension",
+          "count": "3 open",
+          "open": false,
+          "items": [
+            { "title": "Inference and tone (4 misses)", "note": "RC1 classwork", "badge": "Concept" },
+            { "title": "Inference (stuck 5 min)", "note": "Mock 1, Verbal set 1", "badge": "Concept" },
+            { "title": "Inference and critical reasoning (2)", "note": "Mock 1, Verbal set 2", "badge": "Concept" }
+          ]
+        },
+        {
+          "name": "Data Interpretation",
+          "count": "2 open",
+          "open": false,
+          "items": [
+            { "title": "Pie chart (left blank)", "note": "Mock 1, Quant set 2", "badge": "Blank" },
+            { "title": "Pie chart (left blank)", "note": "Mock 1, Quant set 2", "badge": "Blank" }
+          ]
+        },
+        {
+          "name": "Fractions, Decimals, Percentage",
+          "count": "1 open",
+          "open": false,
+          "items": [
+            { "title": "Reciprocals", "note": "Mock 1, Quant set 2, level 2", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Geometry",
+          "count": "1 open",
+          "open": false,
+          "items": [
+            { "title": "Parallel lines", "note": "Mock 1, Quant set 2, level 4", "badge": "Concept" }
+          ]
+        },
+        {
+          "name": "Coordinate Geometry",
+          "count": "1 open",
+          "open": false,
+          "items": [
+            { "title": "Coordinate geometry question", "note": "Mock 1, Quant set 2", "badge": "Rushed" }
+          ]
+        },
+        {
+          "name": "Text Completion",
+          "count": "1 open",
+          "open": false,
+          "items": [
+            { "title": "Vocab in context, including easy ones", "note": "Mock 1, Verbal sets 1 and 2", "badge": "Vocab" }
+          ]
+        },
+        {
+          "name": "Sentence Equivalence",
+          "count": "1 open",
+          "open": false,
+          "items": [
+            { "title": "Vocab in context", "note": "Mock 1, Verbal sets 1 and 2", "badge": "Vocab" }
+          ]
+        }
+      ]
+    },
+
+    "redo": {
+      "title": "Redo cold (7)",
+      "note": "Solve these again with nothing open. The first four were done with Claude. Solo WP Test 3 the same evening came in at 16 of 20, so the help was not doing the work for him, but these four are still untested on his own.",
+      "rows": [
+        { "title": "Oranges: price cut 40%, 4 more for $12, how many for $24 at the original price", "note": "WP Test 2, solved with Claude", "val": "With help" },
+        { "title": "Patrick bought 80 pencils and sold them", "note": "WP Test 2, solved with Claude", "val": "With help" },
+        { "title": "The old man distributed all the gold coins", "note": "WP Test 2, solved with Claude", "val": "With help" },
+        { "title": "Train X leaves New York at 10:00 am", "note": "WP Test 2, solved with Claude", "val": "With help" },
+        { "title": "Rest stops: 10 mph for 50 miles with a 6 min break every 10 miles. Answered 330, key 324", "note": "WP Test 2, Q10", "val": "Missed" },
+        { "title": "Mike and Fritz marathon: Fritz's time when the first third is split by time. Answered 5, key 4.5", "note": "WP Test 2, Q14", "val": "Missed" },
+        { "title": "Eggs and kerosene: give the answer in cents, not dollars. Answered 0.44, key 44", "note": "WP Test 2, Q18", "val": "Missed" }
+      ]
+    },
+
+    "results": {
+      "title": "Results",
+      "rows": [
+        { "title": "Mock Test 1", "note": "Tue 17 Nov. Verbal 141, Quant 139. Quant set 1: 9/12. Quant set 2: 2/16.", "val": "About 280" },
+        { "title": "Statistics Test 1", "note": "Date not recorded. 16 of 26 per the portal summary. Misses: range, mean and median basics, SD.", "val": "About 62%" },
+        { "title": "Statistics Test 2", "note": "Wed 25 Nov. Harder set, mostly level 4 and 5. SD comparisons all correct. Misses: weighted averages and mean/median interplay.", "val": "8 of 20" },
+        { "title": "Statistics Test 1, attempt 2", "note": "Fri 27 Nov. Listed on the portal as RE Test 1. Misses: Q12 select-all slip, Q17 portal duplicate-option bug (his value was right), Q20 range-vs-IQR.", "val": "17 of 20" },
+        { "title": "Statistics Test 3", "note": "Fri 27 Nov. Attempt 1. Every level 5 question correct, no blanks. Misses: Q4 mean-vs-median slip, Q19 close-call SD comparison. Portal summary lines and timings were buggy, so question-level data is the source.", "val": "18 of 20" },
+        { "title": "Statistics Test 4", "note": "Fri 27 Nov. 18 of 19 on scorable items: the Q15 key is mathematically wrong (mean 5, median 4.5, his 0.5 credited to him) and the Q20 figure 404s, unscorable, excluded. Only genuine miss: Q10 sign slip, K = 23 exactly, he picked 22 after rounding 22.8.", "val": "17/20 marked" },
+        { "title": "RC1 classwork", "note": "Date not recorded. All misses were inference and tone questions.", "val": "76%" },
+        { "title": "WP Classwork (Word Problems)", "note": "Sat 29 Nov. First run at word problems. The topic to show progress on.", "val": "11 of 20" },
+        { "title": "WP Test 1 (Word Problems)", "note": "Date not recorded. 12 correct, 5 wrong, 3 blank. The portal read 0 attempts on 30 Nov, so the date was never recorded.", "val": "12 of 20" },
+        { "title": "WP Test 2 (Word Problems), attempt 1, with help", "note": "Thu 10 Dec. 85%, about 34 minutes. Four of the 17 were solved with Claude, so treat 17 as a ceiling, not a solo level. 3 wrong, all slips: Q10 rest-count off-by-one, Q14 carried the twin question over, Q18 dollars instead of cents. The portal summary lines were wrong again (they add to 22 questions); question-level is 17 correct, 3 wrong, 0 blank.", "val": "17 of 20" },
+        { "title": "WP Test 3 (Word Problems), attempt 1", "note": "Thu 10 Dec. 80%, about 37 minutes, solo, no help. Two real gaps (Q10 ratio with time, Q17 rate to hours), one unit slip (Q20), and Q11 was a portal fault, so 16 of 19 answerable. First attempt where the portal header matched the question-level count.", "val": "16 of 20" },
+        { "title": "Numbers Classwork, attempt 1", "note": "Fri 1 Jan. 20 questions. The portal header says 13 correct and 21/20 attempted, both wrong. Question by question: 12 correct (Q1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 20), 7 wrong, and Q15 never recorded an answer. Five real gaps, two slips.", "val": "12 of 20" }
+      ]
+    },
+
+    "week": {
+      "title": "This week",
+      "note": "Week of Mon 28 Dec, the restart. Tell me what to change.",
+      "rows": [
+        { "title": "Numbers", "note": "Started 31 Dec. Classwork first attempt 12 of 20 on 1 Jan; Warmup and the numbered tests still to go", "badge": "In progress", "badgeClass": "b-doing" },
+        { "title": "The two rules", "note": "Root over a sum, and counting multiples by subtracting. Three of the seven Numbers misses are these two", "badge": "To do", "badgeClass": "b-todo" },
+        { "title": "Fractions, decimals and percent", "note": "First set the morning of 2 Jan. Cheat sheet is already live at /gre/fractions", "badge": "To do", "badgeClass": "b-todo" },
+        { "title": "Anki words", "note": "Every day, no exceptions. 15 new a day for a week if retention stays under 80%", "badge": "In progress", "badgeClass": "b-doing" },
+        { "title": "Mock Test 2", "note": "Full two hours, once Numbers and Fractions are both done. Compare against 280", "badge": "To do", "badgeClass": "b-todo" }
+      ]
+    },
+
+    "upnext": {
+      "title": "Up next",
+      "rows": [
+        { "title": "Fractions, decimals and percent: first set Sat 2 Jan morning", "val": "Tomorrow" },
+        { "title": "Numbers: the Warmup layer, then the numbered tests", "val": "This week" },
+        { "title": "Algebra, inequalities and series", "val": "After that" },
+        { "title": "Mock Test 2, full two hours, no sprinting. Compare against 280", "val": "Milestone" }
+      ]
+    },
+
+    "log": {
+      "title": "Study log",
+      "note": "Darker green means a heavier session, a black outline marks a logged day. Grid runs 16 weeks from Mon 16 Nov.",
+      "start": "2026-11-16",
+      "weeks": 16,
+      "callout": { "title": "Off day", "body": "Fri 4 Dec: Sick day with a fever. Words, RC and the quant class were all skipped." },
+      "undated": { "title": "Studied, date not recorded", "body": "Statistics Test 1 (Quant): about 62%, taken before Test 2. RC1 classwork (Verbal): 76%. These join the grid once their days are known." },
+      "sessions": [
+        { "date": "2026-11-17", "title": "Mock Test 1 (baseline)", "note": "Full-length test in 43 min of about 2 h. Scored about 280.", "level": 4 },
+        { "date": "2026-11-25", "title": "Statistics Test 2", "note": "8 of 20 on a harder set (mostly level 4 and 5). All SD comparisons correct.", "level": 3 },
+        { "date": "2026-11-26", "title": "Magoosh vocab words", "note": "Daily words done, straight back after a missed day. The planned stats session moves to another day.", "level": 2 },
+        { "date": "2026-11-27", "title": "Statistics Test 1, attempt 2", "note": "17 of 20 (listed on the portal as RE Test 1). Q12 select-all slip, Q17 portal duplicate-option bug (his value was right), Q20 range-vs-IQR miss.", "level": 4 },
+        { "date": "2026-11-27", "title": "Statistics Test 3", "note": "18 of 20. Every level 5 question correct. Misses: Q4 (mean vs median slip) and Q19 (close-call SD comparison). Timings ignored, the portal timer was glitchy.", "level": 4 },
+        { "date": "2026-11-27", "title": "Statistics Test 4", "note": "Portal-marked 17 of 20; 18 of 19 on scorable items (Q15 credited to him, the Q20 figure 404s and is unscorable). Only genuine miss: Q10, a sign slip.", "level": 4 },
+        { "date": "2026-11-28", "title": "Magoosh vocab words", "note": "243 cards in 42 min (10.4 s/card). Again rate 29%, high, worth watching if it persists. Mature cards 4 of 4.", "level": 3 },
+        { "date": "2026-11-28", "title": "Quant word problems", "note": "Practice session in the evening.", "level": 3 },
+        { "date": "2026-11-28", "title": "GRE lecture", "note": "Attended his GRE lecture.", "level": 3 },
+        { "date": "2026-11-29", "title": "Magoosh vocab words", "note": "Daily Anki words done.", "level": 3 },
+        { "date": "2026-11-29", "title": "WP Classwork (Word Problems)", "note": "11 of 20 on the portal classwork, the first word-problems run.", "level": 3 },
+        { "date": "2026-11-30", "title": "WP Test 1, Q1-5 (practice)", "note": "Tried the first five word-problem questions on the portal and stopped. WP Test 1 does have a saved attempt now (12 correct, 5 wrong, 3 blank), but on 30 Nov the portal read it as 0 attempts, so that attempt has no recorded date.", "level": 2 },
+        { "date": "2026-11-30", "title": "Magoosh vocab words", "note": "Daily Anki words done.", "level": 2 },
+        { "date": "2026-12-03", "title": "Magoosh vocab words (started)", "note": "He said he was doing the words at 9:42 pm. Completion was never confirmed. Dec 1 had no words or study, and Dec 2 vocab is unknown.", "level": 1 },
+        { "date": "2026-12-05", "title": "Magoosh vocab words", "note": "Daily Anki words done, confirmed by him. Back after the fever.", "level": 2 },
+        { "date": "2026-12-06", "title": "Magoosh vocab words", "note": "Daily Anki words done, confirmed by him, while still feverish. No other study that day.", "level": 2 },
+        { "date": "2026-12-07", "title": "Magoosh vocab words", "note": "Daily Anki words done, confirmed by him.", "level": 2 },
+        { "date": "2026-12-08", "title": "Magoosh vocab words", "note": "Daily Anki words done, confirmed by him. No other study reported.", "level": 2 },
+        { "date": "2026-12-10", "title": "Magoosh vocab words", "note": "Daily Anki words done, confirmed by him at 10:37 pm, after the two word-problems runs. Dec 9 was the miss before it.", "level": 2 },
+        { "date": "2026-12-12", "title": "Magoosh vocab words", "note": "268 cards in 45.6 min (10.2 s/card). Again rate 36.19%, up from 19.72% on the 10th; he was mentally exhausted and scattered that evening, so the jump is state, not retention. Nothing reported for the 11th.", "level": 2 },
+        { "date": "2026-12-10", "title": "WP Test 2 (Word Problems), attempt 1", "note": "17 of 20 in about 34 min. Four of the 17 were solved with Claude, so 17 is a ceiling, not his solo level. All 3 misses were slips: Q10 counted a fifth rest after the finish (330, key 324), Q14 carried the twin question's answer over in 5 s (Mike's 5 h, key 4.5 for Fritz), Q18 gave $0.44 where the answer was 44 cents. Same topic was 11 of 20 on 29 Nov.", "level": 4, "val": "With help" },
+        { "date": "2026-12-10", "title": "WP Test 3 (Word Problems), attempt 1", "note": "Solo, no help: 16 of 20 in about 37 min, the first attempt whose per-question timings add up. Level with the 17 of 20 that morning that had four questions helped. Misses: Q10 took the distance ratio and dropped the time condition (2:1, key 6:1, the same idea as WP Classwork Q15), Q17 dropped the t in a rate-to-hours question after 6.5 min and its key is broken too, Q20 used 6,000 seconds instead of 3,600. Q11 was a portal fault, so 16 of 19 answerable.", "level": 4 },
+        { "date": "2026-12-30", "title": "Magoosh vocab words", "note": "122 cards in 24 min, 27 again. First full set back after the trip, finished just after midnight.", "level": 2 },
+        { "date": "2026-12-31", "title": "Magoosh vocab words", "note": "Done and reported just after midnight. No quant on the 31st, so the first Numbers block moved to 1 Jan.", "level": 2 },
+        { "date": "2027-01-01", "title": "Numbers Classwork, attempt 1", "note": "12 of 20 on the first Numbers test. Five real gaps (Q4, Q16, Q14, Q17, Q19), two boundary slips (Q13, Q18), and Q15 where the portal never recorded an answer. Wrong answers averaged 1:03, right ones 1:28, so speed was not the issue.", "level": 3 }
+      ]
+    },
+
+    "vocab": {
+      "title": "Vocab (Anki)",
+      "note": "GRE Vocab List (Magoosh, GregMat). Numbers from his stats export of Wed 30 Dec. Words done on 31 Dec; no export since.",
+      "facts": [
+        { "b": "122", "lbl": "Cards, night of 30 Dec", "note": "23.7 min. 91 review, 31 relearn, 27 again." },
+        { "b": "22.13%", "lbl": "Again rate that night", "note": "27 cards, down from 36.19% on 12 Dec." },
+        { "b": "76.9%", "lbl": "Retention that night", "note": "Against 81.3% for the year. Young cards 76.3%, mature 80%." },
+        { "b": "21 of 31", "lbl": "Days studied, last month", "note": "67.74%. Ten days off, most of them on the trip." },
+        { "b": "241", "lbl": "New cards still untouched", "note": "Down from 295 on 12 Dec. This is the number that decides the timeline." },
+        { "b": "103", "lbl": "Review load a day", "note": "646 queued in total, 91 due tomorrow, 396 mature in the deck." }
+      ],
+      "againTitle": "Again rate",
+      "againRows": [
+        { "title": "Sat 28 Nov", "note": "243 cards in 42 min", "val": "29%" },
+        { "title": "Thu 10 Dec", "note": "43 of 218 cards", "val": "19.72%" },
+        { "title": "Sat 12 Dec", "note": "97 of 268 cards, in a 45 min session. He said at 9:32 pm that he was mentally exhausted and scattered, so this reads as state, not retention.", "val": "36.19%" },
+        { "title": "Wed 30 Dec", "note": "27 of 122 cards in 24 min, the first full set back after the trip", "val": "22.13%" }
+      ],
+      "closing": "Four readings now: 29%, 19.7%, 36.2%, then 22.1% on 30 Dec. Retention that night was 76.9% against 81.3% for the year, and the misses sat almost entirely in young cards (76.3%) rather than mature ones (80%), so the new-card pace is a touch hot rather than the deck being forgotten. What decides the timeline is the new-card count: 241 left, down from 295 on 12 Dec. The thing to fix is days, not pace: 21 of 31 studied last month, ten days off, and the trip explains most of them.",
+      "links": [
+        { "href": "/gre/numbers", "label": "Numbers cheat sheet" },
+        { "href": "/gre/fractions", "label": "Fractions cheat sheet" },
+        { "href": "/gre/word-problems", "label": "Word problems page" },
+        { "href": "/gre/stats", "label": "Statistics page" }
+      ]
+    },
+
+    "next": { "go": "fitness", "label": "Next: Fitness" }
+  },
+
+  "fitness": {
+    "num": "03",
+    "name": "Fitness",
+    "sub": "Run club, the morning rule, the split and the cut.",
+    "facts": [
+      { "b": "Mon, Wed, Fri", "lbl": "Run club", "note": "Reporting time 5:45 am, wake 5:00 on those days. Paused for the trip, back from January." },
+      { "b": "6:30", "lbl": "Wake on gym days", "note": "Up at 6:30 and the workout is the first thing in the day, before anything else." },
+      { "b": "3 sets", "lbl": "Every exercise, from now", "note": "The first two stop two or three reps short. The third is the hard one." },
+      { "b": "Upper / lower / full body", "lbl": "The split", "note": "Full body back in on 1 Jan. Upper and lower follow once a week is under him again." },
+      { "b": "75.35 kg", "lbl": "Last weigh-in, 4 Dec", "note": "About 300-400 kcal under, roughly 2,000 kcal and 140 g protein a day." },
+      { "b": "About 6,800", "lbl": "Steps, a normal day", "note": "His own correction. 20k days are shopping days, not the baseline." }
+    ],
+    "session": {
+      "title": "Full body, first one back (Fri 1 Jan)",
+      "note": "First session since 18 Dec, done at the December weights on purpose. From here it is three sets an exercise: the first two two or three reps short, the third the hard one.",
+      "rows": [
+        { "title": "Incline chest press (per side, height 3): 10 x15, 15 x10-12, 20 x4-5", "note": "Little tension all the way through, so the seat height is the suspect. Trainer to check the setup next session" },
+        { "title": "Close grip cable row: 25 x15, 30 x10, 35 x5, then 25 x5 back-off", "note": "Loading properly. Go slower on the way back on the 25s" },
+        { "title": "Cable lateral raise (per side): 1.5 x16, 1.5 x17 slower, 3 x10", "note": "Cable holds tension the whole way, which is why 3 feels worse than a 5 kg dumbbell" },
+        { "title": "Seated leg extension (height 4): 35 x12, 40 x12-13", "note": "First number on record for this one" },
+        { "title": "Lying leg curl: 30 x12, 35 x12-13", "note": "Second set held the same reps as the first" },
+        { "title": "EZ bar curl (plates only): 10 x15, 15 x7, 15 x10", "note": "Past the card, which asked for 10 and 12.5" },
+        { "title": "Rope tricep pushdown: 12 x16, 13.5 x16, then a drop set from 15", "note": "Drop set reps not reported, so it is not counted as a working set. Next session start on 13.5 and finish on 16" },
+        { "title": "Hanging knee raise", "note": "Not reported, so not assumed done" }
+      ]
+    },
+    "onrecord": {
+      "title": "Sessions on record",
+      "groups": [
+        {
+          "head": "Lower body, Sat 12 Dec",
+          "items": [
+            "First leg day in weeks, completed",
+            "Goblet squat 12 kg, then 16 kg",
+            "Dumbbell RDL 7.5 / 10 / 12 kg",
+            "Hip thrust machine 10 kg a side",
+            "Calf raise on the Smith, with a step under the toes",
+            "No trap bar at his gym, so the dumbbell RDL replaces it for good"
+          ]
+        },
+        {
+          "head": "Upper body baseline, Thu 26 Nov",
+          "items": [
+            "Barbell row 0 / 10 / 20 per side",
+            "Flat chest press 10 to 15 to 20 per side, struggled at 20 x10",
+            "Shoulder press 20 per side for 8, then 9",
+            "DB lateral raise 7.5 kg with a drop to 5 kg",
+            "Standing cable fly 10.5 per side, x10 and x12",
+            "Neutral-grip lat pulldown skipped, core was aching",
+            "DB hammer curl 10 kg x14, 12.5 kg only x7",
+            "DB skull-crusher 5 x12, then 7.5 x10 and x10"
+          ]
+        },
+        {
+          "head": "Full body baseline, Tue 1 Dec",
+          "items": [
+            "Close-grip seated cable row 30 x8, 35 x7, 40 x4",
+            "Incline press 10 x12, 15 x7, 20 x4",
+            "Lying leg curl 40 x10, 45 x10, 50 x8",
+            "Cable lateral raise 1.5 x15, 3 x10, 3 x10",
+            "Rope tricep pushdown 13.5 x13, 16.5 x8, 16.5 x10",
+            "EZ bar curl 10 / 15 / 20 for 15 / 10 / 4",
+            "Leg extension done, numbers not recorded"
+          ]
+        }
+      ]
+    },
+    "gaps": {
+      "title": "Gaps",
+      "body": "Off the gym from 18 Dec to 31 Dec; 1 Jan is the first session back. Run club was paused for the trip, so January is the restart there. Leg extension now has a number (35, then 40), so that gap is closed. Still open: no row on the sheet for 9 Dec, 7 Dec has no distance or pace, and the incline chest press needs a trainer to set the seat before the number means anything.",
+      "links": [ { "href": "https://docs.google.com/spreadsheets/d/1jiVJbja0kAcirOiynw3PthNxSrcltih46RY7rx_t9D0", "label": "Open the Gym Log sheet", "external": true } ]
+    },
+    "next": { "go": "trip", "label": "Next: Trip" }
+  }
+}

@@ -128,6 +128,11 @@ class handler(BaseHTTPRequestHandler):
             self._serve_static_asset(slug)
             return
 
+        # Command centre data file: the hub renders Today/GRE/Fitness from this one JSON file.
+        if slug == "command-center/data.json":
+            self._serve_command_centre_data()
+            return
+
         # Log the hit (Vercel captures stdout in function logs)
         ua = self.headers.get("User-Agent", "-")
         ts = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -207,6 +212,22 @@ class handler(BaseHTTPRequestHandler):
             self.wfile.write(content)
         except FileNotFoundError:
             self._send_404(slug)
+
+    def _serve_command_centre_data(self):
+        """Serve pages/command-center/data.json, the single file the hub renders from."""
+        path = os.path.join(os.path.dirname(__file__), "..", "pages", "command-center", "data.json")
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                content = f.read()
+        except FileNotFoundError:
+            self._send_404("command-center/data.json")
+            return
+
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Cache-Control", "public, max-age=0, s-maxage=60")
+        self.end_headers()
+        self.wfile.write(content.encode("utf-8"))
 
     def _send_json(self, status_code: int, data: dict):
         body = json.dumps(data, indent=2).encode("utf-8")
